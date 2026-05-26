@@ -1,0 +1,14 @@
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\bin\Debug\net10.0\MonProjet.exe
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\bin\Debug\net10.0\MonProjet.deps.json
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\bin\Debug\net10.0\MonProjet.runtimeconfig.json
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\bin\Debug\net10.0\MonProjet.dll
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\bin\Debug\net10.0\MonProjet.pdb
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.AssemblyInfoInputs.cache
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.AssemblyInfo.cs
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.csproj.CoreCompileInputs.cache
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.dll
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\refint\MonProjet.dll
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.pdb
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\MonProjet.genruntimeconfig.cache
+C:\Users\timot\onedrive\bureau\blanc_clerentin\monprojet\obj\Debug\net10.0\ref\MonProjet.dll
